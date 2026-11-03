@@ -2018,6 +2018,54 @@
     ]
   },
   {
+    "date": "2026-10-30",
+    "session": "weekend",
+    "environment": "treadmill",
+    "duration": "29:02",
+    "distance_km": 5.01,
+    "avg_hr_bpm": 184,
+    "max_hr_bpm": 197,
+    "avg_power_w": null,
+    "avg_cadence_spm": 151,
+    "active_kcal": 465,
+    "apple_effort_score": 8,
+    "apple_effort_label": "Difficult",
+    "rpe": null,
+    "fatigue_before_1_5": null,
+    "weight_in_kg": null,
+    "splits": [
+      { "km": 1, "duration": "06:01", "avg_hr_bpm": 148, "avg_power_w": null, "avg_cadence_spm": null },
+      { "km": 2, "duration": "06:00", "avg_hr_bpm": 181, "avg_power_w": null, "avg_cadence_spm": null },
+      { "km": 3, "duration": "05:43", "avg_hr_bpm": 190, "avg_power_w": null, "avg_cadence_spm": null },
+      { "km": 4, "duration": "05:43", "avg_hr_bpm": 193, "avg_power_w": null, "avg_cadence_spm": null },
+      { "km": 5, "duration": "05:35", "avg_hr_bpm": 196, "avg_power_w": null, "avg_cadence_spm": null }
+    ]
+  },
+  {
+    "date": "2026-11-01",
+    "session": "weekend",
+    "environment": "treadmill",
+    "duration": "29:03",
+    "distance_km": 5.0,
+    "avg_hr_bpm": 187,
+    "max_hr_bpm": 198,
+    "avg_power_w": null,
+    "avg_cadence_spm": 149,
+    "active_kcal": 485,
+    "apple_effort_score": 8,
+    "apple_effort_label": "Difficult",
+    "rpe": null,
+    "fatigue_before_1_5": null,
+    "weight_in_kg": null,
+    "splits": [
+      { "km": 1, "duration": "06:18", "avg_hr_bpm": 139, "avg_power_w": null, "avg_cadence_spm": null },
+      { "km": 2, "duration": "05:46", "avg_hr_bpm": 190, "avg_power_w": null, "avg_cadence_spm": null },
+      { "km": 3, "duration": "05:43", "avg_hr_bpm": 192, "avg_power_w": null, "avg_cadence_spm": null },
+      { "km": 4, "duration": "05:43", "avg_hr_bpm": 194, "avg_power_w": null, "avg_cadence_spm": null },
+      { "km": 5, "duration": "05:33", "avg_hr_bpm": 193, "avg_power_w": null, "avg_cadence_spm": null }
+    ]
+  },
+  {
     "date": "YYYY-MM-DD",
     "session": "morning / weekend", 
     "environment": "outdoor / treadmill", 
