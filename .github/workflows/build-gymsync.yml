@@ -1,0 +1,56 @@
+name: Build GymSync
+
+on:
+  push:
+    branches: [main]
+    paths: ["gymsync.py", ".github/workflows/build-gymsync.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            asset: GymSync.exe
+          - os: macos-latest
+            asset: GymSync-mac.zip
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyinstaller
+      - run: pyinstaller --onefile --windowed --name GymSync gymsync.py
+
+      - name: Smoke test the real .exe (window + parse + dashboard, no git)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force smoke_notes | Out-Null
+          Set-Content smoke_notes/Push.md "**01.01.2030:** BW 80`n++Bench press:++ 50kg x10, x8"
+          @{ repo = "$PWD"; notes = "$PWD\smoke_notes" } | ConvertTo-Json | Set-Content dist/gymsync_config.json
+          $env:GYMSYNC_NO_GIT = "1"; $env:GYMSYNC_AUTOCLOSE = "1"; $env:GYMSYNC_NO_BROWSER = "1"
+          $p = Start-Process dist/GymSync.exe -PassThru
+          if (-not $p.WaitForExit(120000)) { $p.Kill(); Write-Error "GymSync hung"; exit 1 }
+          if ($p.ExitCode -ne 0) { Write-Error "GymSync exited with $($p.ExitCode)"; exit 1 }
+          if (-not (Select-String -Path gym/workouts.json -Pattern "2030-01-01" -Quiet)) { Write-Error "session not imported"; exit 1 }
+          Remove-Item dist/gymsync_config.json
+          Write-Output "Smoke test passed"
+
+      - name: Package (Mac)
+        if: runner.os == 'macOS'
+        run: cd dist && zip -qry GymSync-mac.zip GymSync.app
+
+      - name: Publish to the "gymsync" release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create gymsync --title "GymSync" --notes "Windows: download GymSync.exe. Mac: download GymSync-mac.zip. Put it inside your Jogging folder and double-click." 2>/dev/null || true
+          gh release upload gymsync "dist/${{ matrix.asset }}" --clobber

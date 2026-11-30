@@ -1,0 +1,32 @@
+{
+  "Bench press":              {"type": "barbell",    "muscles": ["chest", "triceps", "front delts"], "aliases": ["bench press", "bench"]},
+  "Incline DB press":         {"type": "dumbbell",   "muscles": ["chest", "front delts", "triceps"], "aliases": ["incline db press", "incline press"]},
+  "Incline smith press":      {"type": "machine",    "muscles": ["chest", "front delts", "triceps"], "aliases": ["incline smith press"]},
+  "Cable fly":                {"type": "cable",      "muscles": ["chest"], "aliases": ["chest flys", "chest fly", "cable flys", "cable fly"]},
+  "Chest fly (other machine)":{"type": "machine",    "muscles": ["chest"], "aliases": ["chest flys, other one"]},
+  "Tricep pushdown":          {"type": "cable",      "muscles": ["triceps"], "aliases": ["tricep pushdowns", "tri pushdowns", "tricep pushdown"]},
+  "Dips":                     {"type": "bodyweight", "muscles": ["chest", "triceps"], "aliases": ["dips"]},
+
+  "DB shoulder press":        {"type": "dumbbell",   "muscles": ["front delts", "triceps"], "aliases": ["db shoulder press", "shoulder db press", "shoulder press db"]},
+  "Barbell shoulder press":   {"type": "barbell",    "muscles": ["front delts", "triceps"], "aliases": ["shoulder bar press", "shoulder press bar", "bar shoulder press"]},
+  "Cable side raise":         {"type": "cable",      "muscles": ["side delts"], "aliases": ["cable side raise", "cable side raises", "side raises"]},
+  "Plate raise-press":        {"type": "plate", "pair": true, "muscles": ["front delts"], "aliases": ["superset, raises - press", "superset front raises, press", "shoulder superset", "plate raise-press", "raise press"]},
+  "Rear delt fly":            {"type": "cable",      "muscles": ["rear delts"], "aliases": ["delt flys", "delt fly", "deltoid cable fly", "rear delt fly"]},
+
+  "Pullups":                  {"type": "bodyweight", "muscles": ["back", "biceps"], "aliases": ["pullups", "pull-ups", "pull ups"]},
+  "Chinups":                  {"type": "bodyweight", "muscles": ["back", "biceps"], "aliases": ["chinups", "chin-ups", "chin ups"]},
+  "Lat pulldown":             {"type": "cable",      "muscles": ["back", "biceps"], "aliases": ["pulldowns", "pulldown", "lat pulldown"]},
+  "Cable row":                {"type": "cable",      "muscles": ["back", "biceps", "rear delts"], "aliases": ["rows", "rows, narrow grip", "rows narrow grip", "narrow rows"]},
+  "Single-arm cable row":     {"type": "cable", "per_side": true, "muscles": ["back", "biceps"], "aliases": ["rows, single hand", "rows single hand", "single hand rows"]},
+  "DB curl":                  {"type": "dumbbell",   "muscles": ["biceps"], "aliases": ["db curls", "bicep curls", "db curl", "bicep curl"]},
+  "EZ bar curl":              {"type": "barbell",    "muscles": ["biceps"], "aliases": ["ez bar curls", "ez bar curl"]},
+  "Hammer curl":              {"type": "dumbbell",   "muscles": ["biceps", "forearms"], "aliases": ["hammer curls", "hammer curl"]},
+
+  "Squat":                    {"type": "barbell",    "muscles": ["quads", "glutes"], "aliases": ["squats", "squat"]},
+  "Split squat":              {"type": "dumbbell",   "muscles": ["quads", "glutes"], "aliases": ["split squats", "split squat"]},
+  "Leg extension":            {"type": "machine",    "muscles": ["quads"], "aliases": ["leg extension", "leg extensions"]},
+  "Leg curl":                 {"type": "machine",    "muscles": ["hamstrings"], "aliases": ["leg curls", "leg curl"]},
+  "Standing calf raise":      {"type": "machine",    "muscles": ["calves"], "aliases": ["standing calf raises", "standing calf raise"]},
+  "Calf raise machine":       {"type": "machine",    "muscles": ["calves"], "aliases": ["calf raises machine", "calf raise machine"]},
+  "Ab machine":               {"type": "machine",    "muscles": ["abs"], "aliases": ["ab wheel", "ab machine"]}
+}

@@ -1,0 +1,9 @@
+# GymSync: the app and its per-computer settings stay local
+GymSync.exe
+GymSync.app/
+GymSync-mac.zip
+gymsync_config.json
+__pycache__/
+build/
+dist/
+*.spec

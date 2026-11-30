@@ -1,0 +1,3642 @@
+{
+ "sessions": [
+  {
+   "date": "2025-07-23",
+   "split": "Legs",
+   "exercises": [
+    {
+     "name": "Squat",
+     "raw": "- ++Squats:++ 40kg x 10, 50kg x 8, 60kg x 7, 40kg x 8.",
+     "sets": [
+      {
+       "w": 40.0,
+       "r": 10
+      },
+      {
+       "w": 50.0,
+       "r": 8
+      },
+      {
+       "w": 60.0,
+       "r": 7
+      },
+      {
+       "w": 40.0,
+       "r": 8
+      }
+     ]
+    },
+    {
+     "name": "Split squat",
+     "raw": "- ++Split squats:++ 10kg x 5",
+     "sets": [
+      {
+       "w": 10.0,
+       "r": 5
+      }
+     ]
+    },
+    {
+     "name": "Leg extension",
+     "raw": "- ++Leg extension:++ 36kg x 10, 45kg x 12, 50kg x 12. have to do it slower.",
+     "sets": [
+      {
+       "w": 36.0,
+       "r": 10
+      },
+      {
+       "w": 45.0,
+       "r": 12
+      },
+      {
+       "w": 50.0,
+       "r": 12
+      }
+     ]
+    },
+    {
+     "name": "Ab machine",
+     "raw": "- ++Ab wheel:++ 36kg x 14, 50kg x 12 (x2).",
+     "sets": [
+      {
+       "w": 36.0,
+       "r": 14
+      },
+      {
+       "w": 50.0,
+       "r": 12
+      },
+      {
+       "w": 50.0,
+       "r": 12
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-07-26",
+   "split": "Back",
+   "exercises": [
+    {
+     "name": "Cable row",
+     "raw": "++Rows:++ 45kg x 10…",
+     "sets": [
+      {
+       "w": 45.0,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "name": "Lat pulldown",
+     "raw": "++Pulldowns:++ 45kg x10",
+     "sets": [
+      {
+       "w": 45.0,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "name": "Tricep pushdown",
+     "raw": "++Tri pushdowns:++ 23kg x11",
+     "sets": [
+      {
+       "w": 23.0,
+       "r": 11
+      }
+     ]
+    },
+    {
+     "name": "DB curl",
+     "raw": "++Bicep curls:++ 10kg x12 (x4)",
+     "sets": [
+      {
+       "w": 10.0,
+       "r": 12
+      },
+      {
+       "w": 10.0,
+       "r": 12
+      },
+      {
+       "w": 10.0,
+       "r": 12
+      },
+      {
+       "w": 10.0,
+       "r": 12
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-07-27",
+   "split": "Chest",
+   "exercises": [
+    {
+     "name": "Bench press",
+     "raw": "++Bench press: ++50kg x 10, 55kg x 8 (x2), 60kg x 7. **1800**.",
+     "sets": [
+      {
+       "w": 50.0,
+       "r": 10
+      },
+      {
+       "w": 55.0,
+       "r": 8
+      },
+      {
+       "w": 55.0,
+       "r": 8
+      },
+      {
+       "w": 60.0,
+       "r": 7
+      }
+     ]
+    },
+    {
+     "name": "Cable fly",
+     "raw": "++Chest flys:++ 7.9kg x 13 (x2), 10.2kg x 10 (x2)",
+     "sets": [
+      {
+       "w": 7.9,
+       "r": 13
+      },
+      {
+       "w": 7.9,
+       "r": 13
+      },
+      {
+       "w": 10.2,
+       "r": 10
+      },
+      {
+       "w": 10.2,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "name": "DB shoulder press",
+     "raw": "++Shoulder DB press:++ 15kg x 12, 17.5kg x 10 x8 x7.",
+     "sets": [
+      {
+       "w": 15.0,
+       "r": 12
+      },
+      {
+       "w": 17.5,
+       "r": 10
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-07-30",
+   "split": "Chest",
+   "exercises": [
+    {
+     "name": "Dips",
+     "raw": "++Dips:++ x8",
+     "sets": [
+      {
+       "w": 0.0,
+       "r": 8
+      }
+     ]
+    },
+    {
+     "name": "Bench press",
+     "raw": "++Bench press: ++50kg x 12, 55kg x 10, 57.5kg x7 + 40kg x7. **1832.5**. *pushed last 2 to failure. superset w: rotator cuff*",
+     "sets": [
+      {
+       "w": 50.0,
+       "r": 12
+      },
+      {
+       "w": 55.0,
+       "r": 10
+      },
+      {
+       "w": 57.5,
+       "r": 7
+      },
+      {
+       "w": 40.0,
+       "r": 7,
+       "drop": true
+      }
+     ],
+     "notes": [
+      "pushed last 2 to failure. superset w: rotator cuff"
+     ]
+    },
+    {
+     "name": "Cable fly",
+     "raw": "++Chest flys: ++7.9kg x 12, 10.2kg x 10 (x2), x13",
+     "sets": [
+      {
+       "w": 7.9,
+       "r": 12
+      },
+      {
+       "w": 10.2,
+       "r": 10
+      },
+      {
+       "w": 10.2,
+       "r": 10
+      },
+      {
+       "w": 10.2,
+       "r": 13
+      }
+     ]
+    },
+    {
+     "name": "Tricep pushdown",
+     "raw": "++Tricep pushdowns:++ 17kg x 13, 19.3kg x 10, 19.3kg x 10 *+ dropset*",
+     "sets": [
+      {
+       "w": 17.0,
+       "r": 13
+      },
+      {
+       "w": 19.3,
+       "r": 10
+      },
+      {
+       "w": 19.3,
+       "r": 10
+      }
+     ],
+     "notes": [
+      "+ dropset"
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-08-06",
+   "split": "Chest",
+   "exercises": [
+    {
+     "name": "Bench press",
+     "raw": "++Bench press:++ 50kg x 10, 55kg x 10, 60kg x 9, 55kg x 8. **2030**.",
+     "sets": [
+      {
+       "w": 50.0,
+       "r": 10
+      },
+      {
+       "w": 55.0,
+       "r": 10
+      },
+      {
+       "w": 60.0,
+       "r": 9
+      },
+      {
+       "w": 55.0,
+       "r": 8
+      }
+     ]
+    },
+    {
+     "name": "Cable fly",
+     "raw": "++Chest flys:++ 7.9kg x 12, 10.2kg x 14, 12.5kg x 9, 10.2kg x 10.",
+     "sets": [
+      {
+       "w": 7.9,
+       "r": 12
+      },
+      {
+       "w": 10.2,
+       "r": 14
+      },
+      {
+       "w": 12.5,
+       "r": 9
+      },
+      {
+       "w": 10.2,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "name": "Tricep pushdown",
+     "raw": "++Tricep pushdowns:++ 20.3kg x 10, 23kg x 10, 23kg x 8.",
+     "sets": [
+      {
+       "w": 20.3,
+       "r": 10
+      },
+      {
+       "w": 23.0,
+       "r": 10
+      },
+      {
+       "w": 23.0,
+       "r": 8
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-08-09",
+   "tags": [
+    "not morning"
+   ],
+   "split": "Chest",
+   "exercises": [
+    {
+     "name": "Bench press",
+     "raw": "++Bench press:++ 60kg x 10, 60kg x 10, 60kg x 9, 60kg x 10. **2340**.",
+     "sets": [
+      {
+       "w": 60.0,
+       "r": 10
+      },
+      {
+       "w": 60.0,
+       "r": 10
+      },
+      {
+       "w": 60.0,
+       "r": 9
+      },
+      {
+       "w": 60.0,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "name": "Cable fly",
+     "raw": "++Chest flys:++ 10.2kg x 12, 12.5kg x 10 (x3).  **497.4**.",
+     "sets": [
+      {
+       "w": 10.2,
+       "r": 12
+      },
+      {
+       "w": 12.5,
+       "r": 10
+      },
+      {
+       "w": 12.5,
+       "r": 10
+      },
+      {
+       "w": 12.5,
+       "r": 10
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-08-10",
+   "split": "Arms",
+   "exercises": [
+    {
+     "name": "DB shoulder press",
+     "raw": "++DB shoulder press:++ 17.5kg x 13, 20kg x 10, 20kg x 9, 20kg x 7 + 15kg x 5.",
+     "sets": [
+      {
+       "w": 17.5,
+       "r": 13
+      },
+      {
+       "w": 20.0,
+       "r": 10
+      },
+      {
+       "w": 20.0,
+       "r": 9
+      },
+      {
+       "w": 20.0,
+       "r": 7
+      },
+      {
+       "w": 15.0,
+       "r": 5,
+       "drop": true
+      }
+     ]
+    },
+    {
+     "name": "Cable side raise",
+     "raw": "++Cable side raise:++ 9kg x 10 (x3). *superset w/ rotator cuffs.*",
+     "sets": [
+      {
+       "w": 9.0,
+       "r": 10
+      },
+      {
+       "w": 9.0,
+       "r": 10
+      },
+      {
+       "w": 9.0,
+       "r": 10
+      }
+     ],
+     "notes": [
+      "superset w/ rotator cuffs."
+     ]
+    },
+    {
+     "name": "Pullups",
+     "raw": "++Pullups:++ x4",
+     "sets": [
+      {
+       "w": 0.0,
+       "r": 4
+      }
+     ]
+    },
+    {
+     "name": "Chinups",
+     "raw": "++Chinups:++ x5, x3",
+     "sets": [
+      {
+       "w": 0.0,
+       "r": 5
+      },
+      {
+       "w": 0.0,
+       "r": 3
+      }
+     ]
+    },
+    {
+     "name": "DB curl",
+     "raw": "++DB curls:++ 10kg x 10, x 13, x 10.",
+     "sets": [
+      {
+       "w": 10.0,
+       "r": 10
+      },
+      {
+       "w": 10.0,
+       "r": 13
+      },
+      {
+       "w": 10.0,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "name": "Dips",
+     "raw": "++Dips:++ x7, x5, x4.",
+     "sets": [
+      {
+       "w": 0.0,
+       "r": 7
+      },
+      {
+       "w": 0.0,
+       "r": 5
+      },
+      {
+       "w": 0.0,
+       "r": 4
+      }
+     ]
+    },
+    {
+     "name": "Plate raise-press",
+     "raw": "++Superset, raises - press:++ 10kg x22-25, x20-20, x17-15",
+     "sets": [
+      {
+       "w": 10.0,
+       "r": [
+        22,
+        25
+       ]
+      },
+      {
+       "w": 10.0,
+       "r": [
+        20,
+        20
+       ]
+      },
+      {
+       "w": 10.0,
+       "r": [
+        17,
+        15
+       ]
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-08-14",
+   "split": "Back",
+   "exercises": [
+    {
+     "name": "Pullups",
+     "raw": "++Pullups:++ x6, x3 **783**.",
+     "sets": [
+      {
+       "w": 0.0,
+       "r": 6
+      },
+      {
+       "w": 0.0,
+       "r": 3
+      }
+     ]
+    },
+    {
+     "name": "Cable row",
+     "raw": "++Rows:++ 45kg x 12, 52kg x 8, 47.3kg x 10, 47.3kg x 8. **1807**.",
+     "sets": [
+      {
+       "w": 45.0,
+       "r": 12
+      },
+      {
+       "w": 52.0,
+       "r": 8
+      },
+      {
+       "w": 47.3,
+       "r": 10
+      },
+      {
+       "w": 47.3,
+       "r": 8
+      }
+     ]
+    },
+    {
+     "name": "Lat pulldown",
+     "raw": "++Pulldowns:++ 52kg x 8, 59kg x 10, 59kg x 8, 66kg x 5. **1808**.",
+     "sets": [
+      {
+       "w": 52.0,
+       "r": 8
+      },
+      {
+       "w": 59.0,
+       "r": 10
+      },
+      {
+       "w": 59.0,
+       "r": 8
+      },
+      {
+       "w": 66.0,
+       "r": 5
+      }
+     ]
+    },
+    {
+     "name": "DB curl",
+     "raw": "++Bicep curls:++ 10kg x 13. (x4)",
+     "sets": [
+      {
+       "w": 10.0,
+       "r": 13
+      },
+      {
+       "w": 10.0,
+       "r": 13
+      },
+      {
+       "w": 10.0,
+       "r": 13
+      },
+      {
+       "w": 10.0,
+       "r": 13
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-08-18",
+   "split": "Chest",
+   "exercises": [
+    {
+     "name": "Bench press",
+     "raw": "++Bench press:++ 60kg x 12, 60kg x 10, 60kg x 10, 60kg x 9. **2460**.",
+     "sets": [
+      {
+       "w": 60.0,
+       "r": 12
+      },
+      {
+       "w": 60.0,
+       "r": 10
+      },
+      {
+       "w": 60.0,
+       "r": 10
+      },
+      {
+       "w": 60.0,
+       "r": 9
+      }
+     ]
+    },
+    {
+     "name": "Cable fly",
+     "raw": "++Chest flys:++ 12.5kg x 10 (x2), 12.5kg x 12, 12.5kg x 9. **512.5**.",
+     "sets": [
+      {
+       "w": 12.5,
+       "r": 10
+      },
+      {
+       "w": 12.5,
+       "r": 10
+      },
+      {
+       "w": 12.5,
+       "r": 12
+      },
+      {
+       "w": 12.5,
+       "r": 9
+      }
+     ]
+    },
+    {
+     "name": "Tricep pushdown",
+     "raw": "++Tricep pushdowns:++ 21.6kg x 8, 21.6kg x 9.",
+     "sets": [
+      {
+       "w": 21.6,
+       "r": 8
+      },
+      {
+       "w": 21.6,
+       "r": 9
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-08-20",
+   "split": "Arms",
+   "exercises": [
+    {
+     "name": "Dips",
+     "raw": "++Dips:++ x5, x8, x7.",
+     "sets": [
+      {
+       "w": 0.0,
+       "r": 5
+      },
+      {
+       "w": 0.0,
+       "r": 8
+      },
+      {
+       "w": 0.0,
+       "r": 7
+      }
+     ]
+    },
+    {
+     "name": "DB shoulder press",
+     "raw": "++DB shoulder press:++ 20kg x 10, x9, x12, x10. **820**.",
+     "sets": [
+      {
+       "w": 20.0,
+       "r": 10
+      },
+      {
+       "w": 20.0,
+       "r": 9
+      },
+      {
+       "w": 20.0,
+       "r": 12
+      },
+      {
+       "w": 20.0,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "name": "Chinups",
+     "raw": "++Chinups:++ x5, x5, x4.",
+     "sets": [
+      {
+       "w": 0.0,
+       "r": 5
+      },
+      {
+       "w": 0.0,
+       "r": 5
+      },
+      {
+       "w": 0.0,
+       "r": 4
+      }
+     ]
+    },
+    {
+     "name": "DB curl",
+     "raw": "++DB curls:++ 12.5kg x 10, x8, x6.",
+     "sets": [
+      {
+       "w": 12.5,
+       "r": 10
+      },
+      {
+       "w": 12.5,
+       "r": 8
+      },
+      {
+       "w": 12.5,
+       "r": 6
+      }
+     ]
+    },
+    {
+     "name": "Cable side raise",
+     "raw": "++Cable side raises:++ 5.7kg x 10, x8.",
+     "sets": [
+      {
+       "w": 5.7,
+       "r": 10
+      },
+      {
+       "w": 5.7,
+       "r": 8
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "circuit the three above",
+    "superset both above"
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-08-21",
+   "bw": 89.0,
+   "split": "Back",
+   "exercises": [
+    {
+     "name": "Lat pulldown",
+     "raw": "++Pulldowns:++ 59kg x 9, 59kg x 10, 66kg x 7, 59kg x 10. **2173**.",
+     "sets": [
+      {
+       "w": 59.0,
+       "r": 9
+      },
+      {
+       "w": 59.0,
+       "r": 10
+      },
+      {
+       "w": 66.0,
+       "r": 7
+      },
+      {
+       "w": 59.0,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "name": "Pullups",
+     "raw": "++Pullups:++ x5 **445**.",
+     "sets": [
+      {
+       "w": 0.0,
+       "r": 5
+      }
+     ]
+    },
+    {
+     "name": "Cable row",
+     "raw": "++Rows:++ 45kg x 10, 47.3kg x 9, 47.3kg x 10, 47.3kg x 10 + 39kg x 6. **2055**.",
+     "sets": [
+      {
+       "w": 45.0,
+       "r": 10
+      },
+      {
+       "w": 47.3,
+       "r": 9
+      },
+      {
+       "w": 47.3,
+       "r": 10
+      },
+      {
+       "w": 47.3,
+       "r": 10
+      },
+      {
+       "w": 39.0,
+       "r": 6,
+       "drop": true
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-08-24",
+   "tags": [
+    "not morning"
+   ],
+   "split": "Chest",
+   "exercises": [
+    {
+     "name": "Bench press",
+     "raw": "++Bench press:++ 60kg x 10, 65kg x 10, 70kg x 8, 70kg x 8 + 60kg x 1. **2430**.",
+     "sets": [
+      {
+       "w": 60.0,
+       "r": 10
+      },
+      {
+       "w": 65.0,
+       "r": 10
+      },
+      {
+       "w": 70.0,
+       "r": 8
+      },
+      {
+       "w": 70.0,
+       "r": 8
+      },
+      {
+       "w": 60.0,
+       "r": 1,
+       "drop": true
+      }
+     ]
+    },
+    {
+     "name": "Cable fly",
+     "raw": "++Chest flys:++ 12.5kg x 10, 14.7kg x 7, 12.5kg x 14, 12.5kg x 12.",
+     "sets": [
+      {
+       "w": 12.5,
+       "r": 10
+      },
+      {
+       "w": 14.7,
+       "r": 7
+      },
+      {
+       "w": 12.5,
+       "r": 14
+      },
+      {
+       "w": 12.5,
+       "r": 12
+      }
+     ]
+    },
+    {
+     "name": "Tricep pushdown",
+     "raw": "++Tricep pushdowns:++ 21.6kg x 10 (x3), 21.6kg x 13.",
+     "sets": [
+      {
+       "w": 21.6,
+       "r": 10
+      },
+      {
+       "w": 21.6,
+       "r": 10
+      },
+      {
+       "w": 21.6,
+       "r": 10
+      },
+      {
+       "w": 21.6,
+       "r": 13
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-08-25",
+   "bw": 88.0,
+   "split": "Back",
+   "exercises": [
+    {
+     "name": "Lat pulldown",
+     "raw": "++Pulldowns:++ 59kg x 10, 66kg x 8, 66kg x 7 + 59kg x 3, 61.3kg x 8. **2247.4**.",
+     "sets": [
+      {
+       "w": 59.0,
+       "r": 10
+      },
+      {
+       "w": 66.0,
+       "r": 8
+      },
+      {
+       "w": 66.0,
+       "r": 7
+      },
+      {
+       "w": 59.0,
+       "r": 3,
+       "drop": true
+      },
+      {
+       "w": 61.3,
+       "r": 8
+      }
+     ]
+    },
+    {
+     "name": "Pullups",
+     "raw": "++Pullups:++ x5, x3, x2. **880**.",
+     "sets": [
+      {
+       "w": 0.0,
+       "r": 5
+      },
+      {
+       "w": 0.0,
+       "r": 3
+      },
+      {
+       "w": 0.0,
+       "r": 2
+      }
+     ]
+    },
+    {
+     "name": "Cable row",
+     "raw": "++Rows:++ 45kg x 10, 52kg x 9, 47.3kg x 10, 47.3kg x 9. **1816.7**.",
+     "sets": [
+      {
+       "w": 45.0,
+       "r": 10
+      },
+      {
+       "w": 52.0,
+       "r": 9
+      },
+      {
+       "w": 47.3,
+       "r": 10
+      },
+      {
+       "w": 47.3,
+       "r": 9
+      }
+     ]
+    },
+    {
+     "name": "Hammer curl",
+     "raw": "++Hammer curls:++ 9kg x 14, x15, x10.",
+     "sets": [
+      {
+       "w": 9.0,
+       "r": 14
+      },
+      {
+       "w": 9.0,
+       "r": 15
+      },
+      {
+       "w": 9.0,
+       "r": 10
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-08-26",
+   "split": "Arms",
+   "exercises": [
+    {
+     "name": "DB shoulder press",
+     "raw": "++DB shoulder press:++ 20kg x 12, 20kg x 10, 22.5kg x 9, 20kg x 9. **1645**.",
+     "sets": [
+      {
+       "w": 20.0,
+       "r": 12
+      },
+      {
+       "w": 20.0,
+       "r": 10
+      },
+      {
+       "w": 22.5,
+       "r": 9
+      },
+      {
+       "w": 20.0,
+       "r": 9
+      }
+     ]
+    },
+    {
+     "name": "Cable side raise",
+     "raw": "++Cable side raises:++ 5.7kg x10, x4",
+     "sets": [
+      {
+       "w": 5.7,
+       "r": 10
+      },
+      {
+       "w": 5.7,
+       "r": 4
+      }
+     ]
+    },
+    {
+     "name": "EZ bar curl",
+     "raw": "++EZ bar curls:++ 25kg x 12, x10, x6.",
+     "sets": [
+      {
+       "w": 25.0,
+       "r": 12
+      },
+      {
+       "w": 25.0,
+       "r": 10
+      },
+      {
+       "w": 25.0,
+       "r": 6
+      }
+     ]
+    },
+    {
+     "name": "Plate raise-press",
+     "raw": "++Plate raise-press:++ 10kg x20-20, x15-20",
+     "sets": [
+      {
+       "w": 10.0,
+       "r": [
+        20,
+        20
+       ]
+      },
+      {
+       "w": 10.0,
+       "r": [
+        15,
+        20
+       ]
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "superset:"
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-08-28",
+   "tags": [
+    "quick morning"
+   ],
+   "split": "Chest",
+   "exercises": [
+    {
+     "name": "Bench press",
+     "raw": "++Bench press:++ 60kg x 10, 65kg x 10, 65kg x 10, 65kg x 7 + 60kg x 3. **2535**.",
+     "sets": [
+      {
+       "w": 60.0,
+       "r": 10
+      },
+      {
+       "w": 65.0,
+       "r": 10
+      },
+      {
+       "w": 65.0,
+       "r": 10
+      },
+      {
+       "w": 65.0,
+       "r": 7
+      },
+      {
+       "w": 60.0,
+       "r": 3,
+       "drop": true
+      }
+     ]
+    },
+    {
+     "name": "Cable fly",
+     "raw": "++Chest flys: ++12.5kg x10, x7.",
+     "sets": [
+      {
+       "w": 12.5,
+       "r": 10
+      },
+      {
+       "w": 12.5,
+       "r": 7
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-09-01",
+   "bw": 88.0,
+   "tags": [
+    "not morning"
+   ],
+   "split": "Chest",
+   "exercises": [
+    {
+     "name": "Bench press",
+     "raw": "++Bench press:++ 60kg x 12, 70kg x 10, 70kg x 8, 65kg x 10. **2630**.",
+     "sets": [
+      {
+       "w": 60.0,
+       "r": 12
+      },
+      {
+       "w": 70.0,
+       "r": 10
+      },
+      {
+       "w": 70.0,
+       "r": 8
+      },
+      {
+       "w": 65.0,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "name": "Cable fly",
+     "raw": "++Chest flys:++ 12.5kg x12, x10, x12, x10.",
+     "sets": [
+      {
+       "w": 12.5,
+       "r": 12
+      },
+      {
+       "w": 12.5,
+       "r": 10
+      },
+      {
+       "w": 12.5,
+       "r": 12
+      },
+      {
+       "w": 12.5,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "name": "Tricep pushdown",
+     "raw": "++Tricep pushdowns:++ 21.6kg x 10, 23.8kg x 9, 21.6kg x 10.",
+     "sets": [
+      {
+       "w": 21.6,
+       "r": 10
+      },
+      {
+       "w": 23.8,
+       "r": 9
+      },
+      {
+       "w": 21.6,
+       "r": 10
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-09-02",
+   "split": "Back",
+   "exercises": [
+    {
+     "name": "Cable row",
+     "raw": "++Rows:++ 45kg x 12, 52kg x 10, 47.3kg x 12, 47.3kg x 10. **2100.6**.",
+     "sets": [
+      {
+       "w": 45.0,
+       "r": 12
+      },
+      {
+       "w": 52.0,
+       "r": 10
+      },
+      {
+       "w": 47.3,
+       "r": 12
+      },
+      {
+       "w": 47.3,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "name": "Lat pulldown",
+     "raw": "++Pulldowns:++ 59kg x 10, 66kg x 7, 61.3kg x 8, 61.3kg x 8. **2032.8**.",
+     "sets": [
+      {
+       "w": 59.0,
+       "r": 10
+      },
+      {
+       "w": 66.0,
+       "r": 7
+      },
+      {
+       "w": 61.3,
+       "r": 8
+      },
+      {
+       "w": 61.3,
+       "r": 8
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-09-14",
+   "tags": [
+    "not morning",
+    "headache"
+   ],
+   "split": "Chest",
+   "exercises": [
+    {
+     "name": "Bench press",
+     "raw": "++Bench press:++ 60kg x 12, 70kg x 7, 65kg x 10, 65kg x 6. **2250**.",
+     "sets": [
+      {
+       "w": 60.0,
+       "r": 12
+      },
+      {
+       "w": 70.0,
+       "r": 7
+      },
+      {
+       "w": 65.0,
+       "r": 10
+      },
+      {
+       "w": 65.0,
+       "r": 6
+      }
+     ]
+    },
+    {
+     "name": "Chest fly (other machine)",
+     "raw": "++Chest flys, other one:++ 18kg x10 (x4).",
+     "sets": [
+      {
+       "w": 18.0,
+       "r": 10
+      },
+      {
+       "w": 18.0,
+       "r": 10
+      },
+      {
+       "w": 18.0,
+       "r": 10
+      },
+      {
+       "w": 18.0,
+       "r": 10
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-09-19",
+   "bw": 86.0,
+   "split": "Chest",
+   "exercises": [
+    {
+     "name": "Bench press",
+     "raw": "++Bench press:++ 60kg x 13, 65kg x 8, 65kg x 8, 65kg x 6. **2210**.",
+     "sets": [
+      {
+       "w": 60.0,
+       "r": 13
+      },
+      {
+       "w": 65.0,
+       "r": 8
+      },
+      {
+       "w": 65.0,
+       "r": 8
+      },
+      {
+       "w": 65.0,
+       "r": 6
+      }
+     ]
+    },
+    {
+     "name": "Cable fly",
+     "raw": "++Chest flys:++ 12.5kg x 8, 10.2kg x 10, 10.2kg x 10, 12.5kg x 10.",
+     "sets": [
+      {
+       "w": 12.5,
+       "r": 8
+      },
+      {
+       "w": 10.2,
+       "r": 10
+      },
+      {
+       "w": 10.2,
+       "r": 10
+      },
+      {
+       "w": 12.5,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "name": "Tricep pushdown",
+     "raw": "++Tricep pushdowns:++ 21.6kg x 12, 23.8kg x 12, 23.8kg x 8.",
+     "sets": [
+      {
+       "w": 21.6,
+       "r": 12
+      },
+      {
+       "w": 23.8,
+       "r": 12
+      },
+      {
+       "w": 23.8,
+       "r": 8
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-09-20",
+   "split": "Legs",
+   "exercises": [
+    {
+     "name": "Squat",
+     "raw": "++Squats:++ 40kg x 10, 60kg x 3 + 50kg x 5, 50kg x 9, 60kg x 6. **1640**.",
+     "sets": [
+      {
+       "w": 40.0,
+       "r": 10
+      },
+      {
+       "w": 60.0,
+       "r": 3
+      },
+      {
+       "w": 50.0,
+       "r": 5,
+       "drop": true
+      },
+      {
+       "w": 50.0,
+       "r": 9
+      },
+      {
+       "w": 60.0,
+       "r": 6
+      }
+     ]
+    },
+    {
+     "name": "Leg extension",
+     "raw": "++Leg extension:++ 54kg x 10 (x4).",
+     "sets": [
+      {
+       "w": 54.0,
+       "r": 10
+      },
+      {
+       "w": 54.0,
+       "r": 10
+      },
+      {
+       "w": 54.0,
+       "r": 10
+      },
+      {
+       "w": 54.0,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "name": "Leg curl",
+     "raw": "++Leg curls:++ 50kg x 10 (x2).",
+     "sets": [
+      {
+       "w": 50.0,
+       "r": 10
+      },
+      {
+       "w": 50.0,
+       "r": 10
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-09-21",
+   "bw": 87.0,
+   "split": "Back",
+   "exercises": [
+    {
+     "name": "Pullups",
+     "raw": "++Pullups:++ x4, x3.",
+     "sets": [
+      {
+       "w": 0.0,
+       "r": 4
+      },
+      {
+       "w": 0.0,
+       "r": 3
+      }
+     ]
+    },
+    {
+     "name": "Lat pulldown",
+     "raw": "++Pulldowns:++ 66kg x 10, 66kg x 9, 61.3kg x 8, 61.3kg x 7. **2173.5**.",
+     "sets": [
+      {
+       "w": 66.0,
+       "r": 10
+      },
+      {
+       "w": 66.0,
+       "r": 9
+      },
+      {
+       "w": 61.3,
+       "r": 8
+      },
+      {
+       "w": 61.3,
+       "r": 7
+      }
+     ]
+    },
+    {
+     "name": "Cable row",
+     "raw": "++Rows, narrow grip:++ 45kg x 10, 47.3kg x 10, 52kg x 10, 47.3kg x 12.",
+     "sets": [
+      {
+       "w": 45.0,
+       "r": 10
+      },
+      {
+       "w": 47.3,
+       "r": 10
+      },
+      {
+       "w": 52.0,
+       "r": 10
+      },
+      {
+       "w": 47.3,
+       "r": 12
+      }
+     ]
+    },
+    {
+     "name": "Rear delt fly",
+     "raw": "++Deltoid cable fly:++ 3.4kg x12, x12, 5.7kg x 5 + 3.4kg x 5.",
+     "sets": [
+      {
+       "w": 3.4,
+       "r": 12
+      },
+      {
+       "w": 3.4,
+       "r": 12
+      },
+      {
+       "w": 5.7,
+       "r": 5
+      },
+      {
+       "w": 3.4,
+       "r": 5,
+       "drop": true
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-09-22",
+   "split": "Chest",
+   "exercises": [
+    {
+     "name": "Bench press",
+     "raw": "++Bench press:++ 60kg x 12, 70kg x 10, 70kg x 6 + 60kg x 3, 65kg x 9. **2605**. *Last 2 sets to failure. *",
+     "sets": [
+      {
+       "w": 60.0,
+       "r": 12
+      },
+      {
+       "w": 70.0,
+       "r": 10
+      },
+      {
+       "w": 70.0,
+       "r": 6
+      },
+      {
+       "w": 60.0,
+       "r": 3,
+       "drop": true
+      },
+      {
+       "w": 65.0,
+       "r": 9
+      }
+     ],
+     "notes": [
+      "Last 2 sets to failure."
+     ]
+    },
+    {
+     "name": "Incline DB press",
+     "raw": "++Incline DB press:++ 17.5kg x 10, 20kg x 10, 22.5kg x 8, 22.5kg x 8. **1470**.",
+     "sets": [
+      {
+       "w": 17.5,
+       "r": 10
+      },
+      {
+       "w": 20.0,
+       "r": 10
+      },
+      {
+       "w": 22.5,
+       "r": 8
+      },
+      {
+       "w": 22.5,
+       "r": 8
+      }
+     ]
+    },
+    {
+     "name": "DB shoulder press",
+     "raw": "++DB shoulder press:++ 20kg x8",
+     "sets": [
+      {
+       "w": 20.0,
+       "r": 8
+      }
+     ]
+    },
+    {
+     "name": "Barbell shoulder press",
+     "raw": "++Shoulder bar press:++ 30kg x6, x5, 35kg x3",
+     "sets": [
+      {
+       "w": 30.0,
+       "r": 6
+      },
+      {
+       "w": 30.0,
+       "r": 5
+      },
+      {
+       "w": 35.0,
+       "r": 3
+      }
+     ]
+    },
+    {
+     "name": "Plate raise-press",
+     "raw": "++Plate raise-press:++ 10kg x20-15, x15-10, x15-15",
+     "sets": [
+      {
+       "w": 10.0,
+       "r": [
+        20,
+        15
+       ]
+      },
+      {
+       "w": 10.0,
+       "r": [
+        15,
+        10
+       ]
+      },
+      {
+       "w": 10.0,
+       "r": [
+        15,
+        15
+       ]
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-09-24",
+   "bw": 89.0,
+   "tags": [
+    "not morning"
+   ],
+   "split": "Back",
+   "exercises": [
+    {
+     "name": "Pullups",
+     "raw": "++Pullups:++ x6, x4.",
+     "sets": [
+      {
+       "w": 0.0,
+       "r": 6
+      },
+      {
+       "w": 0.0,
+       "r": 4
+      }
+     ]
+    },
+    {
+     "name": "Lat pulldown",
+     "raw": "++Pulldowns:++ 66kg x 10, x9, 66kg x 7 + 61.3kg x 2, 61.3kg x 8",
+     "sets": [
+      {
+       "w": 66.0,
+       "r": 10
+      },
+      {
+       "w": 66.0,
+       "r": 9
+      },
+      {
+       "w": 66.0,
+       "r": 7
+      },
+      {
+       "w": 61.3,
+       "r": 2,
+       "drop": true
+      },
+      {
+       "w": 61.3,
+       "r": 8
+      }
+     ]
+    },
+    {
+     "name": "Rear delt fly",
+     "raw": "++Deltoid cable fly:++ 3.4kg x12, x12, x11, x10.",
+     "sets": [
+      {
+       "w": 3.4,
+       "r": 12
+      },
+      {
+       "w": 3.4,
+       "r": 12
+      },
+      {
+       "w": 3.4,
+       "r": 11
+      },
+      {
+       "w": 3.4,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "name": "Cable row",
+     "raw": "++Rows, narrow grip:++ 47.3kg x 12, 52kg x10, x9, x9.",
+     "sets": [
+      {
+       "w": 47.3,
+       "r": 12
+      },
+      {
+       "w": 52.0,
+       "r": 10
+      },
+      {
+       "w": 52.0,
+       "r": 9
+      },
+      {
+       "w": 52.0,
+       "r": 9
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-09-25",
+   "split": "Chest",
+   "exercises": [
+    {
+     "name": "Bench press",
+     "raw": "++Bench press:++ 65kg x 10, 70kg x 9, 70kg x 8 + 60kg x 4, 70kg x 6 + 60kg x 4. **2740**.",
+     "sets": [
+      {
+       "w": 65.0,
+       "r": 10
+      },
+      {
+       "w": 70.0,
+       "r": 9
+      },
+      {
+       "w": 70.0,
+       "r": 8
+      },
+      {
+       "w": 60.0,
+       "r": 4,
+       "drop": true
+      },
+      {
+       "w": 70.0,
+       "r": 6
+      },
+      {
+       "w": 60.0,
+       "r": 4,
+       "drop": true
+      }
+     ]
+    },
+    {
+     "name": "Incline DB press",
+     "raw": "++Incline DB press:++ 22.5kg x 10, 25kg x 8, 25kg x 9, 25kg x 8.",
+     "sets": [
+      {
+       "w": 22.5,
+       "r": 10
+      },
+      {
+       "w": 25.0,
+       "r": 8
+      },
+      {
+       "w": 25.0,
+       "r": 9
+      },
+      {
+       "w": 25.0,
+       "r": 8
+      }
+     ]
+    },
+    {
+     "name": "Cable fly",
+     "raw": "++Chest flys:++ 12.5kg x 12, x10, x8 *with negatives*",
+     "sets": [
+      {
+       "w": 12.5,
+       "r": 12
+      },
+      {
+       "w": 12.5,
+       "r": 10
+      },
+      {
+       "w": 12.5,
+       "r": 8
+      }
+     ],
+     "notes": [
+      "with negatives"
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-09-26",
+   "bw": 88.0,
+   "split": "Arms",
+   "exercises": [
+    {
+     "name": "DB shoulder press",
+     "raw": "++Shoulder DB press:++ 20kg x8, x10, x7, x6",
+     "sets": [
+      {
+       "w": 20.0,
+       "r": 8
+      },
+      {
+       "w": 20.0,
+       "r": 10
+      },
+      {
+       "w": 20.0,
+       "r": 7
+      },
+      {
+       "w": 20.0,
+       "r": 6
+      }
+     ]
+    },
+    {
+     "name": "Barbell shoulder press",
+     "raw": "++Shoulder bar press:++ 20kg x8",
+     "sets": [
+      {
+       "w": 20.0,
+       "r": 8
+      }
+     ]
+    },
+    {
+     "name": "Cable side raise",
+     "raw": "++Cable side raises:++ 5.7kg x 10, x8, x8.",
+     "sets": [
+      {
+       "w": 5.7,
+       "r": 10
+      },
+      {
+       "w": 5.7,
+       "r": 8
+      },
+      {
+       "w": 5.7,
+       "r": 8
+      }
+     ]
+    },
+    {
+     "name": "Dips",
+     "raw": "++Dips:++ x7, x7, x6.",
+     "sets": [
+      {
+       "w": 0.0,
+       "r": 7
+      },
+      {
+       "w": 0.0,
+       "r": 7
+      },
+      {
+       "w": 0.0,
+       "r": 6
+      }
+     ]
+    },
+    {
+     "name": "DB curl",
+     "raw": "++DB curls:++ 12.5kg x10, x6-8, x7-9.",
+     "sets": [
+      {
+       "w": 12.5,
+       "r": 10
+      },
+      {
+       "w": 12.5,
+       "r": [
+        6,
+        8
+       ]
+      },
+      {
+       "w": 12.5,
+       "r": [
+        7,
+        9
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Hammer curl",
+     "raw": "++Hammer curls:++ 8kg x20, x12, x13.",
+     "sets": [
+      {
+       "w": 8.0,
+       "r": 20
+      },
+      {
+       "w": 8.0,
+       "r": 12
+      },
+      {
+       "w": 8.0,
+       "r": 13
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-09-27",
+   "split": "Legs",
+   "exercises": [
+    {
+     "name": "Squat",
+     "raw": "++Squats:++ 40kg x 10, 50kg x 10, 60kg x 8, 70kg x 5, 60kg x 7. **2150**.",
+     "sets": [
+      {
+       "w": 40.0,
+       "r": 10
+      },
+      {
+       "w": 50.0,
+       "r": 10
+      },
+      {
+       "w": 60.0,
+       "r": 8
+      },
+      {
+       "w": 70.0,
+       "r": 5
+      },
+      {
+       "w": 60.0,
+       "r": 7
+      }
+     ]
+    },
+    {
+     "name": "Leg curl",
+     "raw": "++Leg curls:++ 50kg x 10 (x3).",
+     "sets": [
+      {
+       "w": 50.0,
+       "r": 10
+      },
+      {
+       "w": 50.0,
+       "r": 10
+      },
+      {
+       "w": 50.0,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "name": "Leg extension",
+     "raw": "++Leg extension:++ 54kg x 10 (x2), 59kg x 10 (x2).",
+     "sets": [
+      {
+       "w": 54.0,
+       "r": 10
+      },
+      {
+       "w": 54.0,
+       "r": 10
+      },
+      {
+       "w": 59.0,
+       "r": 10
+      },
+      {
+       "w": 59.0,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "name": "Standing calf raise",
+     "raw": "++Standing calf raises:++ 30kg x 15, 50kg x 13 (x3).",
+     "sets": [
+      {
+       "w": 30.0,
+       "r": 15
+      },
+      {
+       "w": 50.0,
+       "r": 13
+      },
+      {
+       "w": 50.0,
+       "r": 13
+      },
+      {
+       "w": 50.0,
+       "r": 13
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-09-28",
+   "split": "Chest",
+   "exercises": [
+    {
+     "name": "Bench press",
+     "raw": "++Bench press:++ 60kg x 12, 70kg x 8, 80kg x 6, 70kg x 11 + 60kg x 3. **2710**.",
+     "sets": [
+      {
+       "w": 60.0,
+       "r": 12
+      },
+      {
+       "w": 70.0,
+       "r": 8
+      },
+      {
+       "w": 80.0,
+       "r": 6
+      },
+      {
+       "w": 70.0,
+       "r": 11
+      },
+      {
+       "w": 60.0,
+       "r": 3,
+       "drop": true
+      }
+     ]
+    },
+    {
+     "name": "Incline DB press",
+     "raw": "++Incline DB press:++ 25kg x10, x10, x5, 22.5kg x8",
+     "sets": [
+      {
+       "w": 25.0,
+       "r": 10
+      },
+      {
+       "w": 25.0,
+       "r": 10
+      },
+      {
+       "w": 25.0,
+       "r": 5
+      },
+      {
+       "w": 22.5,
+       "r": 8
+      }
+     ]
+    },
+    {
+     "name": "Incline smith press",
+     "raw": "++Incline smith press:++ 51.3kg x5 **1866**.",
+     "sets": [
+      {
+       "w": 51.3,
+       "r": 5
+      }
+     ]
+    },
+    {
+     "name": "Dips",
+     "raw": "++Dips:++ x7, x5, x4.",
+     "sets": [
+      {
+       "w": 0.0,
+       "r": 7
+      },
+      {
+       "w": 0.0,
+       "r": 5
+      },
+      {
+       "w": 0.0,
+       "r": 4
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-09-30",
+   "split": "Chest",
+   "exercises": [
+    {
+     "name": "Bench press",
+     "raw": "++Bench press:++ 60kg x 12, 70kg x7, x7, x5, x8 + 60kg x 2. **2730**.",
+     "sets": [
+      {
+       "w": 60.0,
+       "r": 12
+      },
+      {
+       "w": 70.0,
+       "r": 7
+      },
+      {
+       "w": 70.0,
+       "r": 7
+      },
+      {
+       "w": 70.0,
+       "r": 5
+      },
+      {
+       "w": 70.0,
+       "r": 8
+      },
+      {
+       "w": 60.0,
+       "r": 2,
+       "drop": true
+      }
+     ]
+    },
+    {
+     "name": "Barbell shoulder press",
+     "raw": "++Shoulder bar press:++ 20kg x 10, 30kg x 8, 35kg x6, x5.",
+     "sets": [
+      {
+       "w": 20.0,
+       "r": 10
+      },
+      {
+       "w": 30.0,
+       "r": 8
+      },
+      {
+       "w": 35.0,
+       "r": 6
+      },
+      {
+       "w": 35.0,
+       "r": 5
+      }
+     ]
+    },
+    {
+     "name": "Tricep pushdown",
+     "raw": "++Tricep pushdowns:++ 23kg x 12, 27kg x 8, 25.3kg x 10.",
+     "sets": [
+      {
+       "w": 23.0,
+       "r": 12
+      },
+      {
+       "w": 27.0,
+       "r": 8
+      },
+      {
+       "w": 25.3,
+       "r": 10
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-10-01",
+   "split": "Back",
+   "exercises": [
+    {
+     "name": "Pullups",
+     "raw": "++Pullups:++ x5, x4.",
+     "sets": [
+      {
+       "w": 0.0,
+       "r": 5
+      },
+      {
+       "w": 0.0,
+       "r": 4
+      }
+     ]
+    },
+    {
+     "name": "Lat pulldown",
+     "raw": "++Pulldowns:++ 66kg x 8, 61.3kg x8, x8, x7.",
+     "sets": [
+      {
+       "w": 66.0,
+       "r": 8
+      },
+      {
+       "w": 61.3,
+       "r": 8
+      },
+      {
+       "w": 61.3,
+       "r": 8
+      },
+      {
+       "w": 61.3,
+       "r": 7
+      }
+     ]
+    },
+    {
+     "name": "Dips",
+     "raw": "++Dips:++ x8, x10, x10, x10, x10.",
+     "sets": [
+      {
+       "w": 0.0,
+       "r": 8
+      },
+      {
+       "w": 0.0,
+       "r": 10
+      },
+      {
+       "w": 0.0,
+       "r": 10
+      },
+      {
+       "w": 0.0,
+       "r": 10
+      },
+      {
+       "w": 0.0,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "name": "Single-arm cable row",
+     "raw": "++Rows, single hand:++ 18kg x 10-10, 25kg x 8-8, 20.3kg x10-10, x10-10.",
+     "sets": [
+      {
+       "w": 18.0,
+       "r": [
+        10,
+        10
+       ]
+      },
+      {
+       "w": 25.0,
+       "r": [
+        8,
+        8
+       ]
+      },
+      {
+       "w": 20.3,
+       "r": [
+        10,
+        10
+       ]
+      },
+      {
+       "w": 20.3,
+       "r": [
+        10,
+        10
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Rear delt fly",
+     "raw": "++Delt flys:++ 3.4kg x10, x10, x10.",
+     "sets": [
+      {
+       "w": 3.4,
+       "r": 10
+      },
+      {
+       "w": 3.4,
+       "r": 10
+      },
+      {
+       "w": 3.4,
+       "r": 10
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-10-03",
+   "split": "Legs",
+   "exercises": [
+    {
+     "name": "Squat",
+     "raw": "++Squats:++ 40kg x 10, 60kg x 8, 60kg x 8, 70kg x 6, 70kg x 5 + 50kg x 4. **2330**.",
+     "sets": [
+      {
+       "w": 40.0,
+       "r": 10
+      },
+      {
+       "w": 60.0,
+       "r": 8
+      },
+      {
+       "w": 60.0,
+       "r": 8
+      },
+      {
+       "w": 70.0,
+       "r": 6
+      },
+      {
+       "w": 70.0,
+       "r": 5
+      },
+      {
+       "w": 50.0,
+       "r": 4,
+       "drop": true
+      }
+     ]
+    },
+    {
+     "name": "Leg extension",
+     "raw": "++Leg extensions:++ 54kg x10, x10, 59kg x10, x10.",
+     "sets": [
+      {
+       "w": 54.0,
+       "r": 10
+      },
+      {
+       "w": 54.0,
+       "r": 10
+      },
+      {
+       "w": 59.0,
+       "r": 10
+      },
+      {
+       "w": 59.0,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "name": "Leg curl",
+     "raw": "++Leg curls:++ 54kg x 8, 50kg x10, x8.",
+     "sets": [
+      {
+       "w": 54.0,
+       "r": 8
+      },
+      {
+       "w": 50.0,
+       "r": 10
+      },
+      {
+       "w": 50.0,
+       "r": 8
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-10-06",
+   "split": "Chest",
+   "exercises": [
+    {
+     "name": "Bench press",
+     "raw": "++Bench press:++ 60kg x 10, 70kg x10, x7, x7, 65kg x 7. **2735**.",
+     "sets": [
+      {
+       "w": 60.0,
+       "r": 10
+      },
+      {
+       "w": 70.0,
+       "r": 10
+      },
+      {
+       "w": 70.0,
+       "r": 7
+      },
+      {
+       "w": 70.0,
+       "r": 7
+      },
+      {
+       "w": 65.0,
+       "r": 7
+      }
+     ]
+    },
+    {
+     "name": "Cable fly",
+     "raw": "++Chest flys:++ 12.5kg x10 (x4).",
+     "sets": [
+      {
+       "w": 12.5,
+       "r": 10
+      },
+      {
+       "w": 12.5,
+       "r": 10
+      },
+      {
+       "w": 12.5,
+       "r": 10
+      },
+      {
+       "w": 12.5,
+       "r": 10
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-10-08",
+   "split": "Back",
+   "exercises": [
+    {
+     "name": "Pullups",
+     "raw": "++Pullups:++ x5, x4.",
+     "sets": [
+      {
+       "w": 0.0,
+       "r": 5
+      },
+      {
+       "w": 0.0,
+       "r": 4
+      }
+     ]
+    },
+    {
+     "name": "Lat pulldown",
+     "raw": "++Pulldowns:++ 66kg x 8, 61.3kg x8, x9, 66kg x 10.",
+     "sets": [
+      {
+       "w": 66.0,
+       "r": 8
+      },
+      {
+       "w": 61.3,
+       "r": 8
+      },
+      {
+       "w": 61.3,
+       "r": 9
+      },
+      {
+       "w": 66.0,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "name": "Rear delt fly",
+     "raw": "++Delt flys:++ 3.4kg x12, x12, x9, x10.",
+     "sets": [
+      {
+       "w": 3.4,
+       "r": 12
+      },
+      {
+       "w": 3.4,
+       "r": 12
+      },
+      {
+       "w": 3.4,
+       "r": 9
+      },
+      {
+       "w": 3.4,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "name": "DB curl",
+     "raw": "++Bicep curls:++ 12.5kg x10. (x3).",
+     "sets": [
+      {
+       "w": 12.5,
+       "r": 10
+      },
+      {
+       "w": 12.5,
+       "r": 10
+      },
+      {
+       "w": 12.5,
+       "r": 10
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-10-11",
+   "split": "Chest",
+   "exercises": [
+    {
+     "name": "Bench press",
+     "raw": "++Bench press:++ 60kg x 12, 70kg x10, x7, x6, 65kg x 9. **2915**.",
+     "sets": [
+      {
+       "w": 60.0,
+       "r": 12
+      },
+      {
+       "w": 70.0,
+       "r": 10
+      },
+      {
+       "w": 70.0,
+       "r": 7
+      },
+      {
+       "w": 70.0,
+       "r": 6
+      },
+      {
+       "w": 65.0,
+       "r": 9
+      }
+     ]
+    },
+    {
+     "name": "DB shoulder press",
+     "raw": "++Shoulder DB press:++ 20kg x9, x8, x9, x8.",
+     "sets": [
+      {
+       "w": 20.0,
+       "r": 9
+      },
+      {
+       "w": 20.0,
+       "r": 8
+      },
+      {
+       "w": 20.0,
+       "r": 9
+      },
+      {
+       "w": 20.0,
+       "r": 8
+      }
+     ]
+    },
+    {
+     "name": "Dips",
+     "raw": "++Dips:++ x6, x7, x5, x5",
+     "sets": [
+      {
+       "w": 0.0,
+       "r": 6
+      },
+      {
+       "w": 0.0,
+       "r": 7
+      },
+      {
+       "w": 0.0,
+       "r": 5
+      },
+      {
+       "w": 0.0,
+       "r": 5
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-10-12",
+   "split": "Legs",
+   "exercises": [
+    {
+     "name": "Squat",
+     "raw": "++Squats:++ 40kg x 10, 60kg x 10, 70kg x 7, 75kg x 7, 80kg x 5 + 60kg x 5. **2715**.",
+     "sets": [
+      {
+       "w": 40.0,
+       "r": 10
+      },
+      {
+       "w": 60.0,
+       "r": 10
+      },
+      {
+       "w": 70.0,
+       "r": 7
+      },
+      {
+       "w": 75.0,
+       "r": 7
+      },
+      {
+       "w": 80.0,
+       "r": 5
+      },
+      {
+       "w": 60.0,
+       "r": 5,
+       "drop": true
+      }
+     ]
+    },
+    {
+     "name": "Leg curl",
+     "raw": "++Leg curls:++ 50kg x 10 (x2).",
+     "sets": [
+      {
+       "w": 50.0,
+       "r": 10
+      },
+      {
+       "w": 50.0,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "name": "Calf raise machine",
+     "raw": "++Calf raises machine:++ 90kg x 13, 99kg x14, x20.",
+     "sets": [
+      {
+       "w": 90.0,
+       "r": 13
+      },
+      {
+       "w": 99.0,
+       "r": 14
+      },
+      {
+       "w": 99.0,
+       "r": 20
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-10-13",
+   "split": "Back",
+   "exercises": [
+    {
+     "name": "Lat pulldown",
+     "raw": "++Pulldowns:++ 61.3kg x 9, 66kg x 8, 61.3kg x10, x8.",
+     "sets": [
+      {
+       "w": 61.3,
+       "r": 9
+      },
+      {
+       "w": 66.0,
+       "r": 8
+      },
+      {
+       "w": 61.3,
+       "r": 10
+      },
+      {
+       "w": 61.3,
+       "r": 8
+      }
+     ]
+    },
+    {
+     "name": "Dips",
+     "raw": "++Dips:++ x11, x10, x10, x10.",
+     "sets": [
+      {
+       "w": 0.0,
+       "r": 11
+      },
+      {
+       "w": 0.0,
+       "r": 10
+      },
+      {
+       "w": 0.0,
+       "r": 10
+      },
+      {
+       "w": 0.0,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "name": "Single-arm cable row",
+     "raw": "++Rows, single hand:++ 20.3kg x10-10 (x3).",
+     "sets": [
+      {
+       "w": 20.3,
+       "r": [
+        10,
+        10
+       ]
+      },
+      {
+       "w": 20.3,
+       "r": [
+        10,
+        10
+       ]
+      },
+      {
+       "w": 20.3,
+       "r": [
+        10,
+        10
+       ]
+      }
+     ]
+    },
+    {
+     "name": "DB curl",
+     "raw": "++Bicep curls:++ 10kg x 10-12 (x4).",
+     "sets": [
+      {
+       "w": 10.0,
+       "r": [
+        10,
+        12
+       ]
+      },
+      {
+       "w": 10.0,
+       "r": [
+        10,
+        12
+       ]
+      },
+      {
+       "w": 10.0,
+       "r": [
+        10,
+        12
+       ]
+      },
+      {
+       "w": 10.0,
+       "r": [
+        10,
+        12
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Hammer curl",
+     "raw": "++Hammer curls:++ 8kg x10, x11, x10.",
+     "sets": [
+      {
+       "w": 8.0,
+       "r": 10
+      },
+      {
+       "w": 8.0,
+       "r": 11
+      },
+      {
+       "w": 8.0,
+       "r": 10
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-10-17",
+   "split": "Chest",
+   "exercises": [
+    {
+     "name": "Bench press",
+     "raw": "++Bench press:++ 60kg x 10, 70kg x10, x8, x10, 80kg x 5 + 60kg x 4. **3200**.",
+     "sets": [
+      {
+       "w": 60.0,
+       "r": 10
+      },
+      {
+       "w": 70.0,
+       "r": 10
+      },
+      {
+       "w": 70.0,
+       "r": 8
+      },
+      {
+       "w": 70.0,
+       "r": 10
+      },
+      {
+       "w": 80.0,
+       "r": 5
+      },
+      {
+       "w": 60.0,
+       "r": 4,
+       "drop": true
+      }
+     ]
+    },
+    {
+     "name": "Squat",
+     "raw": "++Squats:++ 60kg x 10, 70kg x7, x6.",
+     "sets": [
+      {
+       "w": 60.0,
+       "r": 10
+      },
+      {
+       "w": 70.0,
+       "r": 7
+      },
+      {
+       "w": 70.0,
+       "r": 6
+      }
+     ]
+    },
+    {
+     "name": "Dips",
+     "raw": "++Dips:++ x10, x10, x7.",
+     "sets": [
+      {
+       "w": 0.0,
+       "r": 10
+      },
+      {
+       "w": 0.0,
+       "r": 10
+      },
+      {
+       "w": 0.0,
+       "r": 7
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-10-18",
+   "split": "Arms",
+   "exercises": [
+    {
+     "name": "Barbell shoulder press",
+     "raw": "++Shoulder bar press:++ 30kg x 12, 35kg x 10, 40kg x 5, 35kg x8, x8.",
+     "sets": [
+      {
+       "w": 30.0,
+       "r": 12
+      },
+      {
+       "w": 35.0,
+       "r": 10
+      },
+      {
+       "w": 40.0,
+       "r": 5
+      },
+      {
+       "w": 35.0,
+       "r": 8
+      },
+      {
+       "w": 35.0,
+       "r": 8
+      }
+     ]
+    },
+    {
+     "name": "Cable side raise",
+     "raw": "++Cable side raises:++ 5.7kg x10 (x3).",
+     "sets": [
+      {
+       "w": 5.7,
+       "r": 10
+      },
+      {
+       "w": 5.7,
+       "r": 10
+      },
+      {
+       "w": 5.7,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "name": "Tricep pushdown",
+     "raw": "++Tricep pushdowns:++ 23.8kg x10, x12, x8.",
+     "sets": [
+      {
+       "w": 23.8,
+       "r": 10
+      },
+      {
+       "w": 23.8,
+       "r": 12
+      },
+      {
+       "w": 23.8,
+       "r": 8
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-10-20",
+   "bw": 88.0,
+   "split": "Back",
+   "exercises": [
+    {
+     "name": "Pullups",
+     "raw": "++Pullups:++ x7, x4, x5.",
+     "sets": [
+      {
+       "w": 0.0,
+       "r": 7
+      },
+      {
+       "w": 0.0,
+       "r": 4
+      },
+      {
+       "w": 0.0,
+       "r": 5
+      }
+     ]
+    },
+    {
+     "name": "Lat pulldown",
+     "raw": "++Pulldowns:++ 61.3kg x10, x9, 54.3kg x 10.",
+     "sets": [
+      {
+       "w": 61.3,
+       "r": 10
+      },
+      {
+       "w": 61.3,
+       "r": 9
+      },
+      {
+       "w": 54.3,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "name": "Single-arm cable row",
+     "raw": "++Rows single hand:++ 20.3kg x 10-10 (x3).",
+     "sets": [
+      {
+       "w": 20.3,
+       "r": [
+        10,
+        10
+       ]
+      },
+      {
+       "w": 20.3,
+       "r": [
+        10,
+        10
+       ]
+      },
+      {
+       "w": 20.3,
+       "r": [
+        10,
+        10
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Rear delt fly",
+     "raw": "++Delt flys:++ 4.5kg x12, x10, x12, x11.",
+     "sets": [
+      {
+       "w": 4.5,
+       "r": 12
+      },
+      {
+       "w": 4.5,
+       "r": 10
+      },
+      {
+       "w": 4.5,
+       "r": 12
+      },
+      {
+       "w": 4.5,
+       "r": 11
+      }
+     ]
+    },
+    {
+     "name": "DB curl",
+     "raw": "++Bicep curls:++ 10kg x12-12, x10-10 (x3).",
+     "sets": [
+      {
+       "w": 10.0,
+       "r": [
+        12,
+        12
+       ]
+      },
+      {
+       "w": 10.0,
+       "r": [
+        10,
+        10
+       ]
+      },
+      {
+       "w": 10.0,
+       "r": [
+        10,
+        10
+       ]
+      },
+      {
+       "w": 10.0,
+       "r": [
+        10,
+        10
+       ]
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-10-22",
+   "split": "Arms",
+   "exercises": [
+    {
+     "name": "Barbell shoulder press",
+     "raw": "++Shoulder bar press:++ 30kg x 10, 35kg x8, x6, x5.",
+     "sets": [
+      {
+       "w": 30.0,
+       "r": 10
+      },
+      {
+       "w": 35.0,
+       "r": 8
+      },
+      {
+       "w": 35.0,
+       "r": 6
+      },
+      {
+       "w": 35.0,
+       "r": 5
+      }
+     ]
+    },
+    {
+     "name": "Cable side raise",
+     "raw": "++Cable side raises:++ 5.7kg x10 (x3).",
+     "sets": [
+      {
+       "w": 5.7,
+       "r": 10
+      },
+      {
+       "w": 5.7,
+       "r": 10
+      },
+      {
+       "w": 5.7,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "name": "Tricep pushdown",
+     "raw": "++Tricep pushdowns:++ 23.8kg x14, x11, x8.",
+     "sets": [
+      {
+       "w": 23.8,
+       "r": 14
+      },
+      {
+       "w": 23.8,
+       "r": 11
+      },
+      {
+       "w": 23.8,
+       "r": 8
+      }
+     ]
+    }
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2025-11-07",
+   "split": "Chest",
+   "exercises": [
+    {
+     "name": "Bench press",
+     "raw": "++Bench press:++ 60kg x 10, 65kg x 10, 70kg x 6, 60kg x 9.",
+     "sets": [
+      {
+       "w": 60.0,
+       "r": 10
+      },
+      {
+       "w": 65.0,
+       "r": 10
+      },
+      {
+       "w": 70.0,
+       "r": 6
+      },
+      {
+       "w": 60.0,
+       "r": 9
+      }
+     ]
+    },
+    {
+     "name": "Pullups",
+     "raw": "++Pullups:++ x5, x3, x4.",
+     "sets": [
+      {
+       "w": 0.0,
+       "r": 5
+      },
+      {
+       "w": 0.0,
+       "r": 3
+      },
+      {
+       "w": 0.0,
+       "r": 4
+      }
+     ]
+    },
+    {
+     "name": "Cable fly",
+     "raw": "++Cable flys:++ 10.2kg x 12, 12.5kg x8, x10, x12.",
+     "sets": [
+      {
+       "w": 10.2,
+       "r": 12
+      },
+      {
+       "w": 12.5,
+       "r": 8
+      },
+      {
+       "w": 12.5,
+       "r": 10
+      },
+      {
+       "w": 12.5,
+       "r": 12
+      }
+     ]
+    },
+    {
+     "name": "Tricep pushdown",
+     "raw": "++Tricep pushdowns:++ 23kg x 10, 25.3kg x8, x9, x6.",
+     "sets": [
+      {
+       "w": 23.0,
+       "r": 10
+      },
+      {
+       "w": 25.3,
+       "r": 8
+      },
+      {
+       "w": 25.3,
+       "r": 9
+      },
+      {
+       "w": 25.3,
+       "r": 6
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "Superset w/ rotator cuffs"
+   ],
+   "gym": "old"
+  },
+  {
+   "date": "2026-05-20",
+   "split": "Push",
+   "exercises": [
+    {
+     "name": "Bench press",
+     "raw": "++Bench press:++ 50kg x10, 55kg x10, x10.",
+     "sets": [
+      {
+       "w": 50.0,
+       "r": 10
+      },
+      {
+       "w": 55.0,
+       "r": 10
+      },
+      {
+       "w": 55.0,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "name": "Cable fly",
+     "raw": "++Cable flys:++ 8.75kg x10, x12, x12.",
+     "sets": [
+      {
+       "w": 8.75,
+       "r": 10
+      },
+      {
+       "w": 8.75,
+       "r": 12
+      },
+      {
+       "w": 8.75,
+       "r": 12
+      }
+     ]
+    },
+    {
+     "name": "Tricep pushdown",
+     "raw": "++Tricep pushdowns:++ 18.75kg x10, 21.25kg x12, x8, x7.",
+     "sets": [
+      {
+       "w": 18.75,
+       "r": 10
+      },
+      {
+       "w": 21.25,
+       "r": 12
+      },
+      {
+       "w": 21.25,
+       "r": 8
+      },
+      {
+       "w": 21.25,
+       "r": 7
+      }
+     ]
+    }
+   ],
+   "notes": [
+    "jog 6’ 1km"
+   ],
+   "gym": "new"
+  },
+  {
+   "date": "2026-05-26",
+   "split": "Pull",
+   "exercises": [
+    {
+     "name": "Cable row",
+     "raw": "++Rows, narrow grip:++ 40kg x10, 45kg x10, x11, x10.",
+     "sets": [
+      {
+       "w": 40.0,
+       "r": 10
+      },
+      {
+       "w": 45.0,
+       "r": 10
+      },
+      {
+       "w": 45.0,
+       "r": 11
+      },
+      {
+       "w": 45.0,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "name": "Lat pulldown",
+     "raw": "++Pulldowns:++ 50kg x8, 45kg x10, x9, x9.",
+     "sets": [
+      {
+       "w": 50.0,
+       "r": 8
+      },
+      {
+       "w": 45.0,
+       "r": 10
+      },
+      {
+       "w": 45.0,
+       "r": 9
+      },
+      {
+       "w": 45.0,
+       "r": 9
+      }
+     ]
+    },
+    {
+     "name": "Rear delt fly",
+     "raw": "++Delt flys:++ 3.75kg x10, x12, x11.",
+     "sets": [
+      {
+       "w": 3.75,
+       "r": 10
+      },
+      {
+       "w": 3.75,
+       "r": 12
+      },
+      {
+       "w": 3.75,
+       "r": 11
+      }
+     ]
+    },
+    {
+     "name": "DB curl",
+     "raw": "++Bicep curls:++ 10kg x10-10, x8-8, x7-7 *+ 6kg to failure*",
+     "sets": [
+      {
+       "w": 10.0,
+       "r": [
+        10,
+        10
+       ]
+      },
+      {
+       "w": 10.0,
+       "r": [
+        8,
+        8
+       ]
+      },
+      {
+       "w": 10.0,
+       "r": [
+        7,
+        7
+       ]
+      }
+     ],
+     "notes": [
+      "+ 6kg to failure"
+     ]
+    }
+   ],
+   "gym": "new"
+  },
+  {
+   "date": "2026-10-28",
+   "split": "Push",
+   "exercises": [
+    {
+     "name": "Bench press",
+     "raw": "++Bench press:++ 50kg x10, 55kg x8, x5.",
+     "sets": [
+      {
+       "w": 50.0,
+       "r": 10
+      },
+      {
+       "w": 55.0,
+       "r": 8
+      },
+      {
+       "w": 55.0,
+       "r": 5
+      }
+     ]
+    },
+    {
+     "name": "Cable fly",
+     "raw": "++Cable flys:++ 8.75kg x10, x10, x10.",
+     "sets": [
+      {
+       "w": 8.75,
+       "r": 10
+      },
+      {
+       "w": 8.75,
+       "r": 10
+      },
+      {
+       "w": 8.75,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "name": "Tricep pushdown",
+     "raw": "++Tricep pushdowns:++ 18.75kg x10, 21.25kg x10, x8.",
+     "sets": [
+      {
+       "w": 18.75,
+       "r": 10
+      },
+      {
+       "w": 21.25,
+       "r": 10
+      },
+      {
+       "w": 21.25,
+       "r": 8
+      }
+     ]
+    },
+    {
+     "name": "DB shoulder press",
+     "raw": "++Shoulder DB press:++ 14kg x8, x7, x8 + 10kg x5.",
+     "sets": [
+      {
+       "w": 14.0,
+       "r": 8
+      },
+      {
+       "w": 14.0,
+       "r": 7
+      },
+      {
+       "w": 14.0,
+       "r": 8
+      },
+      {
+       "w": 10.0,
+       "r": 5,
+       "drop": true
+      }
+     ]
+    }
+   ],
+   "gym": "new"
+  },
+  {
+   "date": "2026-10-29",
+   "split": "Pull",
+   "exercises": [
+    {
+     "name": "Cable row",
+     "raw": "++Rows, narrow grip:++ 40kg x10, x12, 45kg x10, x10.",
+     "sets": [
+      {
+       "w": 40.0,
+       "r": 10
+      },
+      {
+       "w": 40.0,
+       "r": 12
+      },
+      {
+       "w": 45.0,
+       "r": 10
+      },
+      {
+       "w": 45.0,
+       "r": 10
+      }
+     ]
+    },
+    {
+     "name": "Lat pulldown",
+     "raw": "++Pulldowns:++ 45kg x10, x11, 50kg x8 + 40kg x4",
+     "sets": [
+      {
+       "w": 45.0,
+       "r": 10
+      },
+      {
+       "w": 45.0,
+       "r": 11
+      },
+      {
+       "w": 50.0,
+       "r": 8
+      },
+      {
+       "w": 40.0,
+       "r": 4,
+       "drop": true
+      }
+     ]
+    },
+    {
+     "name": "Rear delt fly",
+     "raw": "++Delt flys:++ 3.75kg x10, x8, x9.",
+     "sets": [
+      {
+       "w": 3.75,
+       "r": 10
+      },
+      {
+       "w": 3.75,
+       "r": 8
+      },
+      {
+       "w": 3.75,
+       "r": 9
+      }
+     ]
+    },
+    {
+     "name": "DB curl",
+     "raw": "++Bicep curls:++ 10kg x10-10, x8-8,",
+     "sets": [
+      {
+       "w": 10.0,
+       "r": [
+        10,
+        10
+       ]
+      },
+      {
+       "w": 10.0,
+       "r": [
+        8,
+        8
+       ]
+      }
+     ]
+    }
+   ],
+   "gym": "new"
+  }
+ ]
+}
